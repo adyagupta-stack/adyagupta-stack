@@ -26,7 +26,7 @@ Interested in building technology that solves real-world problems. Exploring AI,
 
 ### Featured Projects
 
-- **AYUCAREZ** — AI-assisted healthcare platform focused on patient history organization and medical information digitization.
+- **AYUCAREZ** ([Live Website](https://aayuflow.vercel.app)) — AI-assisted healthcare platform focused on patient history organization and medical information digitization.
 - **CareerLens AI** — AI-powered career and internship exploration platform.
 - **Digital Farming Guidance System** — Technology-driven farming guidance solution.
 
